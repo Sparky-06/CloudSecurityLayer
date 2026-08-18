@@ -1,0 +1,10 @@
+.env
+.venv
+.pytest_cache/
+app/__pycache__/
+app/auth/__pycache__/
+app/users/__pycache__/
+test/__pycache__/
+Cloud_Security_Review_1_Docs.pdf
+Cloud_Security_Review_1_Person_2_Codex_Plan.pdf
+cloud_security_two_person_roadmap_reviews.pdf
