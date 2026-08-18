@@ -6,7 +6,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     app_name: str = "Cloud Security Layer"
     database_url: str = "sqlite:///./cloud_security.db"
-    jwt_secret_key: str = "change-this-review-1-secret"
+    jwt_secret_key: str = "Sandosh-sir-the-best"
     jwt_algorithm: str = "HS256"
     access_token_expire_minutes: int = 30
 
